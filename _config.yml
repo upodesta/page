@@ -1,10 +1,11 @@
 # Site settings
 title: Hassan and Associates
-email: info@hassan.com.bd
+email: info@hassan.bd
 description: > # this means to ignore newlines until "baseurl:"
   A Blog Site for Income tax, Company law and Business Service matters
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "" # the base hostname & protocol for your site
+url: "page.hassan.bd" # the base hostname & protocol for your site
+url: "page.hassan.bd" # the base hostname & protocol for your site
 twitter_username: hasanassociates
 github_username:  
 facebook_username: hassan.com.bd
@@ -21,13 +22,13 @@ pagination_type: default  # values [ ops, default ]
 more_vert:
   option1:
     name: Official Site
-    link: https://hassan.com.bd
+    link: https://hassan.bd
   option2:
     name: Official Blog
-    link: https://blog.hassan.com.bd
+    link: https://blog.hassan.bd
   option3:
     name: Diary Blog
-    link: https://diary.hassan.com.bd
+    link: https://diary.hassan.bd
 
 disqus: true
 disqus_shortname: 'hassanandassociates'
