@@ -18,3 +18,5 @@ gem "csv", "~> 3.4"
 gem "tzinfo-data", "~> 1.2026"
 
 gem "webrick", "~> 1.9"
+
+gem "base64", "~> 0.3.0"
