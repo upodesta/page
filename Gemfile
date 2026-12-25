@@ -11,12 +11,12 @@ end
 gem 'wdm', '~> 0.2', platforms: :windows
 gem "bigdecimal"
 gem "rspec"
-gem "jekyll", "~> 4.3"
+gem "jekyll"
 
-gem "csv", "~> 3.4"
+gem "csv"
 
-gem "tzinfo-data", "~> 1.2026"
+gem "tzinfo-data"
 
-gem "webrick", "~> 1.9"
+gem "webrick"
 
-gem "base64", "~> 0.3.0"
+gem "base64"
