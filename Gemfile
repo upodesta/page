@@ -11,4 +11,4 @@ end
 
 gem 'wdm', '~> 0.2', platforms: :windows
 gem "bigdecimal"
-gem "rspec", "~> 3.13"
+gem "rspec"
