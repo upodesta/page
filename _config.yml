@@ -1,40 +1,136 @@
-# Site settings
-title: Hassan and Associates
-email: info@hassan.bd
-description: > # this means to ignore newlines until "baseurl:"
-  A Blog Site for Income tax, Company law and Business Service matters
-baseurl: "" # the subpath of your site, e.g. /blog/
-url: "page.hassan.bd" # the base hostname & protocol for your site
-url: "page.hassan.bd" # the base hostname & protocol for your site
-twitter_username: hasanassociates
-github_username:  
-facebook_username: hassan.com.bd
-google_play: 
-google_plus_com: # Community link
-google_plus_per:  #Personal link
-facebook_app_id: 
+# ==============================================================================
+# Site Settings
+# ==============================================================================
+title: "Hassan and Associates"
+tagline: "Tax, Corporate Law & Business Advisory Insights"
+email: "info@hassan.bd"
+description: >-
+  Practical insights, regulatory updates, and expert guidance on Income Tax,
+  Company Law, VAT, and Business Services in Bangladesh.
 
-# Layout settings
-header_type: default  # values [ drawer, default ]
-post_type: highlight    # values [ highlight, default ]
-pagination_type: default  # values [ ops, default ]
+baseurl: ""
+url: "https://page.hassan.bd"
+timezone: "Asia/Dhaka"
+lang: "en-BD"
+
+# ==============================================================================
+# Author & Social Profiles
+# ==============================================================================
+author:
+  name: "Hassan and Associates"
+  email: "info@hassan.bd"
+  url: "https://hassan.bd"
+
+twitter_username: "hasanassociates"
+facebook_username: "hassan.com.bd"
+github_username: ""
+linkedin_username: ""
+
+# ==============================================================================
+# Theme Layout & Navigation Settings
+# ==============================================================================
+header_type: "default"
+post_type: "highlight"
+pagination_type: "default"
 
 more_vert:
   option1:
-    name: Official Site
-    link: https://hassan.bd
+    name: "Official Website"
+    link: "https://hassan.bd"
   option2:
-    name: Official Blog
-    link: https://blog.hassan.bd
+    name: "Official Blog"
+    link: "https://blog.hassan.bd"
   option3:
-    name: Diary Blog
-    link: https://diary.hassan.bd
+    name: "Diary Blog"
+    link: "https://diary.hassan.bd"
 
+# ==============================================================================
+# Custom Collections (Dedicated Legal & Tax Sections)
+# ==============================================================================
+collections:
+  circulars:
+    output: true
+    permalink: /circulars/:path/
+  case_studies:
+    output: true
+    permalink: /case-studies/:path/
+  forms:
+    output: true
+    permalink: /forms/:path/
+
+# ==============================================================================
+# Clean URLs & Default Front Matter
+# ==============================================================================
+permalink: /:categories/:title/
+
+defaults:
+  # Standard Blog Posts
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "Hassan and Associates"
+      comments: true
+
+  # Tax & Regulatory Circulars (NBR, RJSC, Bangladesh Bank)
+  - scope:
+      path: ""
+      type: "circulars"
+    values:
+      layout: "post"
+      author: "Hassan and Associates"
+      comments: false
+
+  # Client Case Studies
+  - scope:
+      path: ""
+      type: "case_studies"
+    values:
+      layout: "post"
+      author: "Hassan and Associates"
+      comments: false
+
+  # Downloadable Forms & Checklists
+  - scope:
+      path: ""
+      type: "forms"
+    values:
+      layout: "page"
+      comments: false
+
+# ==============================================================================
+# Comments & Analytics
+# ==============================================================================
 disqus: true
-disqus_shortname: 'hassanandassociates'
+disqus_shortname: "hassanandassociates"
+google_analytics: ""
 
-# Enter your Google Analytics web tracking code (e.g. UA-2110908-2) to activate tracking
-google_analytics: 'UA-66934702-28'
-
-# Build settings
+# ==============================================================================
+# Build, Markdown & Sass Settings
+# ==============================================================================
 markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+sass:
+  style: compressed
+  quiet_deps: true
+  silence_deprecations:
+    - import
+    - global-builtin
+    - color-functions
+    - slash-div
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - README.md
