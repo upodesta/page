@@ -1,18 +1,14 @@
-# frozen_string_literal: true
-
 source "https://rubygems.org"
 
-gem "jekyll", ">= 4.4"
-gem "bigdecimal", ">= 4.1"
-gem "logger"
-gem "webrick"
+gem "github-pages", group: :jekyll_plugins
 
-# Add your theme and plugins below if used in _config.yml:
-# gem "minima", "~> 2.5"
-# group :jekyll_plugins do
-#   gem "jekyll-feed"
-# end
+group :jekyll_plugins do
+  gem 'jekyll-feed' 
+  gem 'jekyll-sitemap'
+  gem 'jekyll-paginate' 
+  gem 'jekyll-seo-tag' 
+end
 
-gem "jekyll-seo-tag", ">= 2.9"
-gem "jekyll-sitemap", ">= 1.4"
-gem "jekyll-feed", ">= 0.18.0"
+gem 'wdm', '~> 0.2', platforms: :windows
+gem "bigdecimal"
+gem "rspec", "~> 3.13"
